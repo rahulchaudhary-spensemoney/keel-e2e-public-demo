@@ -1,7 +1,7 @@
 const http = require('node:http');
 
 const PORT = Number(process.env.PORT || 3080);
-const RELEASE = 'v1';
+const RELEASE = 'v2';
 
 const server = http.createServer((req, res) => {
   if (req.url === '/health' || req.url === '/healthz') {
@@ -11,6 +11,7 @@ const server = http.createServer((req, res) => {
       app: 'keel-e2e-public-demo',
       visibility: 'public',
       release: RELEASE,
+      banner: process.env.APP_BANNER || null,
       port: PORT,
       timestamp: new Date().toISOString(),
     }));
