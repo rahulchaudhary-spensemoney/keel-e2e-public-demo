@@ -1,0 +1,9 @@
+{
+  "name": "keel-e2e-public-demo",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
