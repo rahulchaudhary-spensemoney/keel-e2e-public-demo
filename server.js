@@ -1,7 +1,7 @@
 const http = require('node:http');
 
 const PORT = Number(process.env.PORT || 3080);
-const RELEASE = 'v2';
+const RELEASE = 'v3';
 
 const server = http.createServer((req, res) => {
   if (req.url === '/health' || req.url === '/healthz') {
